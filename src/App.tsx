@@ -1,9 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import LandingPage from "./components/LandingPage";
-import ProfileSuccess from "./components/ProfileSuccess";
-import ViewProfile from "./components/ViewProfile";
-import CreateProfile from "./components/CreateProfile";
-import EditProfile from "./components/EditProfile";
+import { lazy } from "react";
+
+const CreateProfile = lazy(() => import("./components/CreateProfile"));
+const ProfileSuccess = lazy(() => import("./components/ProfileSuccess"));
+const ViewProfile = lazy(() => import("./components/ViewProfile"));
+const EditProfile = lazy(() => import("./components/EditProfile"));
 
 function App() {
   return (
